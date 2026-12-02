@@ -18,7 +18,7 @@
 
 ## About Me
 
-Third-year cybersecurity student at CUST (CGPA 3.61) specializing in **web application security**, **network penetration testing**, and **embedded/IoT security**. I'm a hands-on practitioner: I build the lab, break it, document it, and then work out the defense.
+Third-year cybersecurity student at CUST (CGPA 3.57) specializing in **web application security**, **network penetration testing**, and **embedded/IoT security**. I'm a hands-on practitioner: I build the lab, break it, document it, and then work out the defense.
 
 I believe that understanding how attacks work is the foundation of building better defenses. All research documented here was conducted in authorized, controlled lab environments.
 
